@@ -1,0 +1,87 @@
+{
+  "name": "Vidya Keerthana",
+  "contact": {
+    "location": "Coimbatore, Tamil Nadu",
+    "phone": "9840462523",
+    "email": "keerthanaraviselvam@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vidya-keerthana-s-01a320389",
+    "github": "https://github.com/Vidyakeerthana"
+  },
+  "links": {
+    "email": "mailto:keerthanaraviselvam@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vidya-keerthana-s-01a320389",
+    "github": "https://github.com/Vidyakeerthana"
+  },
+  "professional_summary": "B.E. Computer Science and Engineering (AI & ML) student with an interest in artificial intelligence and machine learning. Skilled in Python, SQL and C++, with projects in credit risk classification and retinopathy detection, and internships at InternPe and CodeAlpha.",
+  "education": [
+    {
+      "degree": "B.E. – Computer Science and Engineering (AI & ML)",
+      "institution": "Kathir College of Engineering",
+      "duration": "2024–2028 (Pursuing)"
+    },
+    {
+      "degree": "HSC (Class XII)",
+      "institution": "Maharishi Vidya Mandir School, Karaikudi",
+      "score": "79%"
+    },
+    {
+      "degree": "SSLC (Class X)",
+      "institution": "Maharishi Vidya Mandir School, Karaikudi",
+      "score": "89%"
+    }
+  ],
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "SQL",
+      "C++"
+    ],
+    "libraries": [
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "Matplotlib"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Jupyter Notebook"
+    ],
+    "areas_of_interest": [
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Credit Risk Classification",
+      "description": [
+        "Worked on a project to classify applicants or loans by credit risk."
+      ]
+    },
+    {
+      "title": "Retinopathy Detection",
+      "description": [
+        "Worked on a project to identify retinopathy, a disease of the retina."
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "company": "InternPe",
+      "duration": "4 weeks"
+    },
+    {
+      "company": "CodeAlpha",
+      "duration": "1 month"
+    }
+  ],
+  "hackathons": [
+    "AlgoRush Hackathon",
+    "Smart India Hackathon (SIH)"
+  ],
+  "certifications": [
+    "Machine Learning – Infosys",
+    "Fundamentals of Python"
+  ]
+}
